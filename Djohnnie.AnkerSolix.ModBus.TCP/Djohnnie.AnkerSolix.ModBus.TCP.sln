@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Djohnnie.AnkerSolix.ModBus.TCP", "Djohnnie.AnkerSolix.ModBus.TCP\Djohnnie.AnkerSolix.ModBus.TCP.csproj", "{59A966DA-9F0C-43BC-B6C3-B9F9050BA9B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Djohnnie.AnkerSolix.ModBus.TCP.TestConsole", "Djohnnie.AnkerSolix.ModBus.TCP.TestConsole\Djohnnie.AnkerSolix.ModBus.TCP.TestConsole.csproj", "{6B5DA259-1F21-4B0B-8E4C-459C92D64C80}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59A966DA-9F0C-43BC-B6C3-B9F9050BA9B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59A966DA-9F0C-43BC-B6C3-B9F9050BA9B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59A966DA-9F0C-43BC-B6C3-B9F9050BA9B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59A966DA-9F0C-43BC-B6C3-B9F9050BA9B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B5DA259-1F21-4B0B-8E4C-459C92D64C80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B5DA259-1F21-4B0B-8E4C-459C92D64C80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B5DA259-1F21-4B0B-8E4C-459C92D64C80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B5DA259-1F21-4B0B-8E4C-459C92D64C80}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E2AC0D3-40EF-49DF-A6D1-0DF46E6E8274}
+	EndGlobalSection
+EndGlobal

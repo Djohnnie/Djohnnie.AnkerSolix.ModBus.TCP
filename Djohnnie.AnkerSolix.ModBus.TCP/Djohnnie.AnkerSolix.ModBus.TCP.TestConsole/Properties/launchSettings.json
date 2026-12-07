@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Djohnnie.AnkerSolix.ModBus.TCP.TestConsole": {
+      "commandName": "Project",
+      "commandLineArgs": "--ip 192.168.10.202 --port 502 --unit 1"
+    }
+  }
+}

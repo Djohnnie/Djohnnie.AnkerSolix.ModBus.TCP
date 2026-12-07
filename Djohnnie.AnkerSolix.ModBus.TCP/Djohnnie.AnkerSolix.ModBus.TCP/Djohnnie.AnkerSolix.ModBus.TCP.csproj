@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<PackRelease>true</PackRelease>
+		<Title>Modbus over TCP API for use with Anker SOLIX home batteries (Solarbank Max AC, Solarbank Max, XE AC, XE).</Title>
+		<Authors>Johnny Hooyberghs</Authors>
+		<Description>Modbus over TCP API for use with Anker SOLIX home batteries (Solarbank Max AC, Solarbank Max, XE AC, XE).</Description>
+		<PackageTags>anker;solix;solarbank;modbus;tcp;battery;energy</PackageTags>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageProjectUrl>https://github.com/Djohnnie/Djohnnie.AnkerSolix.ModBus.TCP</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Djohnnie/Djohnnie.AnkerSolix.ModBus.TCP</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="NModbus" Version="3.0.83" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+</Project>
